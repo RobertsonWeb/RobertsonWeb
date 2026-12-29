@@ -1,6 +1,6 @@
 # Robertson Ebling dos Santos
 
-### Software Engineer | Tech Entrepreneur | Co-Founder at ERClinic
+### Software Engineer | Tech Entrepreneur | HealthTech & AI | Co-Founder at ERClinic
 
 I'm a software developer and technology entrepreneur passionate about building software, solving real-world problems and transforming ideas into scalable products.
 
